@@ -225,7 +225,7 @@ export function PracticeQuestions({
         <div className="actions">
           <button
             type="button"
-            className="btn"
+            className="btn success"
             onClick={() => {
               onMarkTopicComplete(topic.id);
               onBackToPlan();

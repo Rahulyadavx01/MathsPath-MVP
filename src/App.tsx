@@ -122,7 +122,7 @@ export default function App() {
           </nav>
           <div className="rule" />
           <p className="tiny">
-            Low-fidelity grayscale MVP based on the MathsPath wireframe.
+            Structured Engineering Mathematics-I MVP (Plan → Learn → Practice).
           </p>
         </aside>
 

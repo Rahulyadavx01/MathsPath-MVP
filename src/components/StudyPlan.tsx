@@ -73,7 +73,7 @@ export function StudyPlan({
           </select>
         </div>
         <p className="tiny">
-          {selectedUnit.subtitle} • Sample syllabus data until verified against your university syllabus.
+          {selectedUnit.subtitle} (verify against your university syllabus).
         </p>
       </SectionCard>
 
