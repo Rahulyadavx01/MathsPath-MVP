@@ -1,28 +1,45 @@
-# MathsPath
+# MathsPath — Engineering Mathematics-I Study Assistant
 
-**Project:** MathsPath – Engineering Mathematics-I Study Assistant (MVP)  
-**Student Name:** Rahul Singh  
+**Student:** Rahul Singh  
 **Roll Number:** 2602003  
+**Project:** B.Tech Problem Hunt MVP  
 
-## Overview
+## About the Project
 
-MathsPath is a beginner-friendly web application built with React, TypeScript, and Vite using a clean, low-fidelity grayscale layout based on [MathsPath-Wireframe.html](./docs/MathsPath-Wireframe.html).
+MathsPath is a beginner-friendly study assistant designed to help first-year B.Tech students prepare for Engineering Mathematics-I.
 
-## How to Start the Project
+## Problem
 
-1. Open the `MathsPath-MVP` folder in your terminal.
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
-4. Open the local URL shown in the terminal (by default `http://localhost:5173`) in your browser.
+Students may face difficulties organising their study schedule, understanding mathematical topics, and practising numerical questions.
 
-## Project Documentation
+## Main Features
 
-- [Product Brief](./docs/PRODUCT-BRIEF.md)
-- [Implementation Plan](./docs/IMPLEMENTATION-PLAN.md)
-- [Wireframe Reference](./docs/MathsPath-Wireframe.html)
+1. Study Plan — Organised topics and study progress.
+2. Topic Learning — Explanations, formulas, and solved numerical examples.
+3. Practice Questions — Answer checking and explanations.
+
+## Technology Stack
+
+- React
+- TypeScript
+- Vite
+- CSS
+- Browser localStorage
+- GitHub
+- Vercel
+
+## Live Website
+
+https://mathspath-mvp.vercel.app
+
+## GitHub Repository
+
+https://github.com/Rahulyadavx01/MathsPath-MVP.git
+
+## Project Scope
+
+This MVP includes only the three Must-have features. Login, payment, chatbot, and social features are excluded.
+
+## Student Learning
+
+This project helped me understand product planning, wireframing, AI-assisted development, React components, testing, GitHub version control, and deployment.
